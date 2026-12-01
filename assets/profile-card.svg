@@ -140,7 +140,7 @@
   </g>
   <g class="fade-in-up">
     <text x="100" y="150" class="stat-label">Total Commits:</text>
-    <text x="300" y="150" class="stat-value">1002</text>
+    <text x="300" y="150" class="stat-value">1003</text>
   </g>
   <g class="fade-in-up">
     <text x="100" y="180" class="stat-label">Coding Time:</text>
@@ -148,7 +148,7 @@
   </g>
   <g class="fade-in-up">
     <text x="100" y="210" class="stat-label">Contributions (2026):</text>
-    <text x="300" y="210" class="stat-value">1083</text>
+    <text x="300" y="210" class="stat-value">1084</text>
   </g>
 
   <!-- right column -->
