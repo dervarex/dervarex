@@ -1,4 +1,4 @@
-![Profile Card](https://raw-github-profile-card.dervarex.workers.dev/assets/profile-card.svg)
+![dervarex@nixos](https://raw-github-profile-card.dervarex.workers.dev/assets/desk-profile.svg)
 
 ---
 
@@ -11,16 +11,14 @@ After discontinuing PandaClient, I wanted to give back to my community (of 2 peo
 Well, after about 7 months of constant development on minified I kinda got tired of it, and nobody using it didn't make that better. So I let claude make me an UI library that works like I, as a backend developer, want it to work, so I can do further Projects. Minified wasn't dead yet, but atleast temporarely paused. Well that burnout lasted for a few days only, then I returned with a different approach and more structure. UI Lib kinda got abandoned a few weeks after too, so I was focused on minified again.
 
 [more about me](https://dervarex.is-a.dev/)
+
 ---
 
 ### Tech & Tools
 
-![Ziit Stats](https://raw-github-profile-card.dervarex.workers.dev/assets/ziit-stats.svg)
+![ziit stats](https://raw-github-profile-card.dervarex.workers.dev/assets/desk-coding.svg)
 
-![Java](https://img.shields.io/badge/Java-2d2d2d?style=flat&labelColor=1c1c1c&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-2d2d2d?style=flat&labelColor=1c1c1c&logo=git&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-2d2d2d?style=flat&labelColor=1c1c1c&logo=blender&logoColor=white)
-![NixOS](https://img.shields.io/badge/NixOS-2d2d2d?style=flat&labelColor=1c1c1c&logo=nixos&logoColor=white)
+![java, git, blender, nixos, dwm](https://raw-github-profile-card.dervarex.workers.dev/assets/desk-tech.svg)
 
 ---
 
@@ -28,4 +26,4 @@ Well, after about 7 months of constant development on minified I kinda got tired
 
 This is the one I'm currently focusing on:
 
-[![Minified](./assets/minified-card.svg?v=1789921131)](https://github.com/dervarex/minified/)
+[![minified](https://raw-github-profile-card.dervarex.workers.dev/assets/desk-project.svg)](https://github.com/dervarex/minified/)
