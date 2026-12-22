@@ -29,12 +29,3 @@ Well, after about 7 months of constant development on minified I kinda got tired
 This is the one I'm currently focusing on:
 
 [![Minified](./assets/minified-card.svg?v=1789921131)](https://github.com/dervarex/minified/)
-
----
-
-
-> **Note:** The automated commits in this repo are not contribution farming
->
-> They exist because the stats updater and the time-based card renderer run on
-> my own server, and I didn't want that server exposed publicly just so I have
-> a cool README. So the cards are rendered locally and pushed as static assets instead
